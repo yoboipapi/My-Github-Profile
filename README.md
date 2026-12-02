@@ -1,6 +1,7 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/yoboipapi/My-Github-Profile/main/assets/banner.svg" alt="Header banner" width="100%"/>
+<img src="https://raw.githubusercontent.com/yoboipapi/My-Github-Profile/main/banner.svg"
+     alt="Header banner" width="100%"/>
 
 </div>
 
@@ -69,6 +70,7 @@ Your University
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/yoboipapi/My-Github-Profile/main/assets/footer.svg" alt="Footer" width="100%"/>
+<img src="https://raw.githubusercontent.com/yoboipapi/My-Github-Profile/main/footer.svg"
+     alt="Footer" width="100%"/>
 
 </div>

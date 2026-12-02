@@ -21,7 +21,7 @@ Web and Mobile Application Designer and Developer with a focus on user-centered 
 
 **Bachelor of Science in Information Technology**<br>
 Web and Mobile Application Development<br>
-Your University
+Manuel S. Enverga University Foundation - Lucena City
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2200&pause=100000&color=7C83FF&vCenter=true&width=420&height=36&repeat=false&lines=Core+Competencies" alt="Core Competencies"/>
 
@@ -30,7 +30,7 @@ Your University
   <img src="https://img.shields.io/badge/UX%20Design-2563EB?style=flat-square" alt="UX Design"/>
   <img src="https://img.shields.io/badge/Wireframing-0EA5E9?style=flat-square" alt="Wireframing"/>
   <img src="https://img.shields.io/badge/Prototyping-14B8A6?style=flat-square" alt="Prototyping"/>
-  <img src="https://img.shields.io/badge/Responsive%20Design-F59E0B?style=flat-square" alt="Responsive Design"/>
+  <img src="https://img.shields.io/badge/Developer-F59E0B?style=flat-square" alt="Developer"/>
   <img src="https://img.shields.io/badge/Design%20Systems-EC4899?style=flat-square" alt="Design Systems"/>
 </p>
 
@@ -66,7 +66,7 @@ Your University
 | :-- | :-- | :-- |
 | **Sow2Track** | Web and mobile application for sow gestation tracking, designed for small-scale pig farmers. | Figma · React · Flutter |
 | **GadgRents** | iOS gadget-rental application providing a streamlined borrowing workflow. | Figma · Swift · SwiftUI · Xcode |
-| **Upcoming Project** | Description to be added. | To be added |
+| **FelyneBites** | Felyne Bites is an online food ordering platform designed for the MSEUF University Canteen | Figma · Figmamake  |
 
 <div align="center">
 

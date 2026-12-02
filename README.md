@@ -1,7 +1,8 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/yoboipapi/My-Github-Profile/main/banner.svg"
-     alt="Header banner" width="100%"/>
+<p align="center">
+  <img src="./banner.svg" width="100%" alt="Animated Developer Header"/>
+</p>
 
 </div>
 
@@ -70,7 +71,8 @@ Manuel S. Enverga University Foundation - Lucena City
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/yoboipapi/My-Github-Profile/main/footer.svg"
-     alt="Footer" width="100%"/>
+<p align="center">
+  <img src="./footer.svg" width="100%" alt="Animated Developer Footer"/>
+</p>
 
 </div>
